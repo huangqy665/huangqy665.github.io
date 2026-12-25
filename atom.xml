@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>Mogic</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <id>https://huangqy665.github.io/</id>
+  <link href="https://huangqy665.github.io/" rel="alternate"/>
+  <link href="https://huangqy665.github.io/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, Mogic</rights>
+  <title>Mogic's Blog</title>
+  <updated>2026-12-25T06:57:35.783Z</updated>
+  <entry>
+    <author>
+      <name>Mogic</name>
+    </author>
+    <content>
+      <![CDATA[<p>Welcome to visist my website.</p>]]>
+    </content>
+    <id>https://huangqy665.github.io/2026/12/24/hello-world/</id>
+    <link href="https://huangqy665.github.io/2026/12/24/hello-world/"/>
+    <published>2026-12-24T14:52:14.060Z</published>
+    <summary>
+      <![CDATA[<p>Welcome to visist my website.</p>]]>
+    </summary>
+    <title>Hello World</title>
+    <updated>2026-12-25T06:57:35.783Z</updated>
+  </entry>
+</feed>
