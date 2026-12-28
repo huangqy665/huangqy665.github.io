@@ -1,0 +1,132 @@
+/* Scoped to the portfolio. Other Icarus pages retain their original style. */
+.article:has(.mogic-about) { padding: 0; }
+.article:has(.mogic-about) > h1.title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.mogic-about {
+  --bg: #0a141e; --panel: #101f2b; --text: #eef5f7; --muted: #b7c8ce;
+  --accent: #61e6d3; --line: #2a4351; --mono: 'Source Code Pro', 'Menlo', 'Consolas', monospace;
+  color: var(--text); background: var(--bg); border: 1px solid var(--line);
+  padding: clamp(24px, 5vw, 72px); border-radius: 6px; line-height: 1.8;
+  font-family: system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  overflow-wrap: anywhere;
+}
+.mogic-about * { box-sizing: border-box; }
+.mogic-about h1, .mogic-about h2, .mogic-about h3 { color: var(--text); line-height: 1.28; margin: 0; }
+.mogic-about p { color: var(--muted); margin: 0; font-size: 15px; }
+.mogic-about a { color: var(--accent); text-decoration: none; }
+.mogic-about a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.mogic-about .about-hero { position: relative; display:grid; grid-template-columns: minmax(0, 1fr) minmax(130px, 230px); gap: clamp(24px, 5vw, 60px); align-items:center; padding-bottom: 48px; border-bottom: 1px solid var(--line); }
+.mogic-about .about-kicker { color: var(--accent); font: 600 12px/1.5 var(--mono); letter-spacing: .12em; margin: 0 0 20px; }
+.mogic-about .about-indicator { display: inline-block; width: 8px; height: 8px; background: var(--accent); border-radius: 50%; margin-right: 7px; }
+.mogic-about .about-hero h1 { font-weight: 750; font-size: clamp(40px, 6vw, 66px); letter-spacing: -.055em; }
+.mogic-about .about-hero h1 span { color: var(--accent); display: block; font-size: .56em; font-family: var(--mono); letter-spacing: -.05em; margin: 4px 0 18px; }
+.mogic-about .about-lead { color: var(--text); font-size: clamp(19px, 2.4vw, 25px); font-weight: 650; margin: 0 0 14px; }
+.mogic-about .about-intro { max-width: 64ch; font-size: 16px; }
+.mogic-about .about-links { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 0; }
+.mogic-about .about-button { border: 1px solid var(--line); padding: 9px 16px; border-radius: 3px; font-size: 14px; font-weight: 650; display: inline-flex; gap: 10px; align-items: center; }
+.mogic-about .about-button:hover { border-color: var(--accent); background: #19313b; }
+.mogic-about .about-button-primary { background: var(--accent); color: #0b1c21; border-color: var(--accent); }
+.mogic-about .about-button-primary:hover { background: #9af9e9; color: #0b1c21; }
+.mogic-about .about-portrait { margin: 0; border: 1px solid var(--line); padding: 8px; position: relative; }
+.mogic-about .about-portrait:before, .mogic-about .about-portrait:after { content: ''; position:absolute; width: 26px; height: 26px; border: 2px solid var(--accent); }
+.mogic-about .about-portrait:before { top:-1px;left:-1px;border-right:0;border-bottom:0; }
+.mogic-about .about-portrait:after { bottom:-1px;right:-1px;border-left:0;border-top:0; }
+.mogic-about .about-portrait img { display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover; }
+.mogic-about .about-section { margin: 42px 0 0; padding: 0; }
+.mogic-about .about-section-title { display:flex; gap:14px; align-items: baseline; margin:0 0 21px; padding:0 0 13px; border-bottom:1px solid var(--line); }
+.mogic-about .about-section-title > span { color:var(--accent); font:600 16px var(--mono); }
+.mogic-about .about-section-title h2 { font-size: clamp(23px,3vw,30px); font-weight:700; letter-spacing:-.02em; }
+.mogic-about .about-projects { display:grid; gap:15px; }
+.mogic-about .about-project { background:var(--panel); border:1px solid var(--line); border-left:3px solid var(--accent); padding:clamp(18px,3vw,30px); display:grid; grid-template-columns:56px minmax(0,1fr); gap:16px; }
+.mogic-about .about-project-index { color:var(--accent); font:600 15px var(--mono); align-self:start; padding-top:5px; }
+.mogic-about .about-eyebrow { color:var(--accent); font:500 12px/1.5 var(--mono); margin-bottom:9px; }
+.mogic-about .about-project h3 { font-size:clamp(21px,2.7vw,27px); margin-bottom:12px; }
+.mogic-about .about-project p:not(.about-eyebrow) { max-width:76ch; font-size:15px; }
+.mogic-about .about-flow { display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-top:17px; font:500 12px/1.5 var(--mono); }
+.mogic-about .about-flow span { padding:5px 9px; border:1px solid var(--line); color:var(--text); background:var(--bg); }
+.mogic-about .about-flow b { color:var(--accent); }
+.mogic-about .about-list, .mogic-about .about-timeline { margin:0; list-style:none; padding:0; }
+.mogic-about .about-list li { display:grid; grid-template-columns:36px minmax(0,1fr); gap:16px; padding:17px 0; border-bottom:1px solid var(--line); margin:0; }
+.mogic-about .about-list li:last-child { border-bottom:0; }
+.mogic-about .about-list li > span { color:var(--accent); font:400 14px var(--mono); padding-top:4px; }
+.mogic-about .about-list h3, .mogic-about .about-timeline h3 { font-size:18px; margin:0 0 5px; }
+.mogic-about .about-timeline { border-left:1px solid var(--line); margin-left:6px; }
+.mogic-about .about-timeline li { position:relative; padding:12px 0 22px 24px; display:flex; justify-content:space-between; gap:14px; align-items:flex-start; margin:0; }
+.mogic-about .about-timeline li::before { content:''; width:9px;height:9px; background:var(--accent); position:absolute; top:19px;left:-5px; }
+.mogic-about .about-label, .mogic-about time { font:500 12px/1.6 var(--mono); color:var(--accent); }
+.mogic-about .about-label { white-space:nowrap; border:1px solid var(--line); padding:3px 8px; }
+.mogic-about .about-tags { display:flex; gap:10px; flex-wrap:wrap; }
+.mogic-about .about-tags span { border:1px solid var(--line); color:var(--text); font-size:14px; padding:7px 12px; background:var(--panel); }
+.mogic-about .about-end { border-top:1px solid var(--line); padding-top:22px; margin-top:42px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; color:var(--muted); font:500 13px var(--mono); }
+@media (max-width: 660px) {
+  .mogic-about { padding:22px; border-radius:4px; }
+  .mogic-about .about-hero { grid-template-columns:1fr; gap:23px; padding-bottom:32px; }
+  .mogic-about .about-portrait { grid-row:1; width:118px; }
+  .mogic-about .about-section { margin-top:31px; }
+  .mogic-about .about-project { grid-template-columns:1fr; gap:8px; }
+  .mogic-about .about-project-index { padding:0; }
+  .mogic-about .about-timeline li { flex-direction:column; gap:8px; }
+}
+
+/* Progressive enhancement: no portfolio content is hidden without JavaScript. */
+.mogic-about .about-terminal {
+  position: relative; margin: 0 0 31px; border: 1px solid var(--line); background: #070f17;
+  box-shadow: inset 0 1px 0 #314c58; overflow: hidden; border-radius: 4px;
+  font: 500 13px/1.65 var(--mono); letter-spacing: .01em;
+}
+.mogic-about .about-terminal-bar {
+  display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between;
+  background:#10212c; border-bottom:1px solid var(--line); padding:10px 15px;
+}
+.mogic-about .about-terminal-title { display:flex; gap:8px; align-items:center; color:var(--text); font-weight:650; }
+.mogic-about .about-terminal-dots { display:inline-flex; gap:5px; }
+.mogic-about .about-terminal-dots i { width:7px; height:7px; border-radius:50%; background:#375363; }
+.mogic-about .about-terminal-dots i:first-child { background:var(--accent); }
+.mogic-about .about-terminal-actions { display:flex; align-items:center; gap:10px; }
+.mogic-about .about-terminal-status { color:var(--accent); font-size:12px; }
+.mogic-about .about-terminal-button {
+  appearance:none; color:var(--text); background:transparent; border:1px solid var(--line); border-radius:3px;
+  padding:4px 11px; font:inherit; cursor:pointer; transition:background .15s, border-color .15s;
+}
+.mogic-about .about-terminal-button:hover { border-color:var(--accent); background:#19313b; }
+.mogic-about .about-terminal-button:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+.mogic-about .about-terminal-log { padding:15px 19px; min-height:122px; }
+.mogic-about .about-terminal-row { display:flex; gap:12px; min-height:1.75em; align-items:baseline; }
+.mogic-about .about-terminal-prefix { flex:none; width:4.7ch; color:#88aaba; text-align:left; }
+.mogic-about .about-terminal-row:first-child .about-terminal-prefix { color:var(--accent); }
+.mogic-about .about-terminal-row span:last-child { color:#e4f2f1; overflow-wrap:anywhere; }
+.mogic-about .about-terminal-row[data-tone="success"] .about-terminal-prefix { color:var(--accent); }
+.mogic-about .about-terminal[data-state="running"] .about-terminal-row[data-current="true"] span:last-child::after {
+  content:""; display:inline-block; width:.5em; height:1em; margin-left:3px; background:var(--accent);
+  vertical-align:-.1em; animation:about-cursor 850ms steps(1,end) infinite;
+}
+@keyframes about-cursor { 50% { opacity:0; } }
+.mogic-about .about-project { transition: border-color .22s ease, box-shadow .22s ease; }
+.mogic-about .about-project:hover { border-color:#4d9d9a; box-shadow:0 10px 25px #060e15a0; }
+.mogic-about .about-flow b { display:inline-block; }
+@media (max-width:660px) {
+  .mogic-about .about-terminal { margin-bottom:22px; }
+  .mogic-about .about-terminal-bar { padding:9px 11px; }
+  .mogic-about .about-terminal-log { padding:11px; font-size:12px; }
+  .mogic-about .about-terminal-row { gap:8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mogic-about .about-terminal-row span::after { animation:none !important; }
+  .mogic-about .about-project, .mogic-about .about-terminal-button { transition:none; }
+}
+html:has(.mogic-about),
+body:has(.mogic-about) {
+    background-color: #0b1220;
+} 
+
+/* Motion enhancement: the original dark palette and layout remain unchanged. */
+.mogic-about .about-flow > span { display: inline-block; }
+.mogic-about .about-motion-timeline { position: relative; }
+.mogic-about .about-motion-timeline::after {
+  content: ''; position: absolute; top: 0; bottom: 0; left: -1px; width: 2px;
+  background: var(--accent); transform-origin: top;
+  transform: scaleY(var(--about-track-progress, 0)); pointer-events: none;
+  box-shadow: 0 0 7px #61e6d34d;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mogic-about .about-motion-timeline::after { display: none; }
+}
